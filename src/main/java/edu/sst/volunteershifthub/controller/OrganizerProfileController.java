@@ -45,7 +45,7 @@ public class OrganizerProfileController {
     @PatchMapping("/{id}")
     public OrganizerProfileResponse patch(
             @PathVariable Long id,
-            @RequestBody OrganizerProfilePatchRequest request) {
+            @Valid @RequestBody OrganizerProfilePatchRequest request) {
         return service.patch(id, request);
     }
 
